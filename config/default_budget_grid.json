@@ -1,0 +1,28 @@
+{
+  "schema_id": "oss.agent_cost_shield.grid.v1",
+  "parameters": {
+    "max_session_usd": 5.0,
+    "downgrade_trigger_ratio": 0.7,
+    "max_identical_calls_in_window": 3,
+    "window_size_events": 10,
+    "tokens_per_million": 1000000,
+    "round_digits": 6
+  },
+  "model_tiers": {
+    "frontier": {
+      "input_usd_per_1m": 5.0,
+      "output_usd_per_1m": 15.0,
+      "fallback": "mid_tier"
+    },
+    "mid_tier": {
+      "input_usd_per_1m": 0.6,
+      "output_usd_per_1m": 2.4,
+      "fallback": "edge_fast"
+    },
+    "edge_fast": {
+      "input_usd_per_1m": 0.05,
+      "output_usd_per_1m": 0.15,
+      "fallback": "block"
+    }
+  }
+}
