@@ -5,4 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "agent-cost-shield-proxy"
 version = "0.1.0"
+description = "Deterministic multi-agent LLM budget firewall, sliding-window loop-breaker, and progressive model-tier fallback router."
+readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.10"
+
+[project.scripts]
+agent-cost-shield = "agent_cost_shield.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
