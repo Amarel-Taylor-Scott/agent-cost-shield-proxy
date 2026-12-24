@@ -33,9 +33,9 @@ Agent Request -> SHA-256 Loop-Breaker -> Declarative Budget Grid -> Tier Cascade
 
 ## Companion Analog Org Brain Ecosystem
 
-- **Teleion Labs Analog Org Brain Platform:** [teleionlabs.com](https://teleionlabs.com/) - managed edge context vaults, `0-100` epistemic signal weighting, and multi-agent MCP memory.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
 - **Org Brain Readiness & Contention Grader:** [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader) - evaluate organizational memory contention, signal freshness, and cost exposure.
-- **Plans & Value-Metric Packaging:** [app.teleionlabs.com/pricing](https://app.teleionlabs.com/pricing) - Free Sandbox, Pro, Team, and Multi-Client Agency vaults indexed by Weighted Context Signals.
+- [Teleion Labs](https://teleionlabs.com/): [One price.](https://app.teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.
 - **Open-Core Org Brain Generator:** [github.com/Amarel-Taylor-Scott/org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - pure-stdlib workspace generator across 7 composable presets and `0-100` analog epistemic scoring.
 - **Public Benchmarks & Portfolio:** [benchmarks.teleionlabs.com/portfolio](https://benchmarks.teleionlabs.com/portfolio/) - reproducible latency and cost-governance evaluations.
 
